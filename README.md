@@ -1,6 +1,3 @@
-Got it — I’ll split it into two Markdown sections, so it’s clean and easy to follow.
-
-README Part 1: Overview & Setup
 # Local Generative AI with Ollama and Streamlit
 
 This project is a simple **local Generative AI chatbot** built using [Ollama](https://ollama.org/) and [Streamlit](https://streamlit.io/).  
