@@ -1,7 +1,2 @@
-pdfplumber
-torch
-chromadb
-transformers
-sentence-transformers
-Pillow
-pytesseract
+streamlit
+ollama
